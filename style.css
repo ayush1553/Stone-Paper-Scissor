@@ -1,0 +1,96 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.title{
+    height: 5rem;
+    background-color: #361F27;
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 700;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.symbols{
+    height: 20rem;
+    /* background-color: aqua; */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color: #F2F4F3;
+    font-size: 10rem;
+    gap: 2rem;
+}
+
+.choices{
+    height: 15rem;
+    width: 15rem;
+    /* background-color: blue; */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+#rock{
+    background-color: #912F56;
+}
+#paper{
+    background-color: #0075A2;
+}
+#scissor{
+    background-color: #7272AB;
+}
+
+.scores{
+    height: 15rem;
+    /* background-color: antiquewhite; */
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color: #361F27;
+    font-size: 2rem;
+    gap: 6rem;
+}
+
+#user-score,#comp-score{
+    font-size: 4rem;
+}
+
+.msg{
+    height: 5rem;
+    
+    background-color: white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2rem; 
+}
+
+.msgp{
+    height: 3rem;
+    width: 20rem;
+    background-color: #361F27;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+}
+
+.Rborder{
+    border:1rem solid green;
+}
+.Wborder{
+    border:1rem solid red;
+}
+.Wmsg{
+    background-color: red;
+}
+.Rmsg{
+    background-color: green;
+}
